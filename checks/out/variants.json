@@ -1,0 +1,662 @@
+{
+  "ALL": {
+    "desc": "全部 7 个缺陷",
+    "failed_scenes": [
+      "h2_floor_texture",
+      "h3_near_clip",
+      "h4_stretch",
+      "h5_alpha",
+      "h6_depth_order",
+      "h7_mixed",
+      "h8_tex_alpha",
+      "v2_floor_texture",
+      "v3_near_clip",
+      "v4_stretch_light",
+      "v5_glass_alpha",
+      "v6_depth_order"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 194,
+        "mean": 115.349,
+        "pass": false
+      },
+      "h3_near_clip": {
+        "max": 70,
+        "mean": 27.5053,
+        "pass": false
+      },
+      "h4_stretch": {
+        "max": 127,
+        "mean": 5.9076,
+        "pass": false
+      },
+      "h5_alpha": {
+        "max": 59,
+        "mean": 12.9416,
+        "pass": false
+      },
+      "h6_depth_order": {
+        "max": 99,
+        "mean": 56.788,
+        "pass": false
+      },
+      "h7_mixed": {
+        "max": 152,
+        "mean": 23.3982,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 118,
+        "mean": 46.5651,
+        "pass": false
+      },
+      "v1_cube": {
+        "max": 1,
+        "mean": 0.0015,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 201,
+        "mean": 119.1773,
+        "pass": false
+      },
+      "v3_near_clip": {
+        "max": 145,
+        "mean": 16.4673,
+        "pass": false
+      },
+      "v4_stretch_light": {
+        "max": 90,
+        "mean": 0.7398,
+        "pass": false
+      },
+      "v5_glass_alpha": {
+        "max": 29,
+        "mean": 6.4399,
+        "pass": false
+      },
+      "v6_depth_order": {
+        "max": 98,
+        "mean": 47.4161,
+        "pass": false
+      }
+    }
+  },
+  "R1": {
+    "desc": "属性按屏幕重心坐标线性插值，缺透视校正（1/w）",
+    "failed_scenes": [
+      "h2_floor_texture",
+      "h5_alpha",
+      "h7_mixed",
+      "h8_tex_alpha",
+      "v2_floor_texture"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 142,
+        "mean": 19.334,
+        "pass": false
+      },
+      "h3_near_clip": {
+        "max": 1,
+        "mean": 0.0091,
+        "pass": true
+      },
+      "h4_stretch": {
+        "max": 1,
+        "mean": 0.0161,
+        "pass": true
+      },
+      "h5_alpha": {
+        "max": 40,
+        "mean": 0.054,
+        "pass": false
+      },
+      "h6_depth_order": {
+        "max": 1,
+        "mean": 0.1351,
+        "pass": true
+      },
+      "h7_mixed": {
+        "max": 153,
+        "mean": 15.8776,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 91,
+        "mean": 19.5129,
+        "pass": false
+      },
+      "v1_cube": {
+        "max": 1,
+        "mean": 0.0015,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 154,
+        "mean": 20.7332,
+        "pass": false
+      },
+      "v3_near_clip": {
+        "max": 1,
+        "mean": 0.0002,
+        "pass": true
+      },
+      "v4_stretch_light": {
+        "max": 1,
+        "mean": 0.036,
+        "pass": true
+      },
+      "v5_glass_alpha": {
+        "max": 1,
+        "mean": 0.0011,
+        "pass": true
+      },
+      "v6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "R2": {
+    "desc": "近平面裁剪生成的交点沿用端点 w，未对 w 插值",
+    "failed_scenes": [
+      "h2_floor_texture",
+      "h3_near_clip",
+      "h7_mixed",
+      "v2_floor_texture",
+      "v3_near_clip"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 183,
+        "mean": 97.084,
+        "pass": false
+      },
+      "h3_near_clip": {
+        "max": 70,
+        "mean": 27.4962,
+        "pass": false
+      },
+      "h4_stretch": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h5_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h7_mixed": {
+        "max": 47,
+        "mean": 1.1387,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v1_cube": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 186,
+        "mean": 103.8865,
+        "pass": false
+      },
+      "v3_near_clip": {
+        "max": 145,
+        "mean": 16.1614,
+        "pass": false
+      },
+      "v4_stretch_light": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v5_glass_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "R3": {
+    "desc": "法线用模型矩阵 3x3 变换，缺逆转置",
+    "failed_scenes": [
+      "h4_stretch",
+      "h7_mixed",
+      "v4_stretch_light"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h4_stretch": {
+        "max": 127,
+        "mean": 5.9476,
+        "pass": false
+      },
+      "h5_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h7_mixed": {
+        "max": 24,
+        "mean": 0.2062,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v1_cube": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v4_stretch_light": {
+        "max": 90,
+        "mean": 0.7481,
+        "pass": false
+      },
+      "v5_glass_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "R4": {
+    "desc": "深度缓冲在每个物体前被清空（应整帧一次）",
+    "failed_scenes": [
+      "h3_near_clip",
+      "h5_alpha",
+      "h6_depth_order",
+      "h7_mixed",
+      "h8_tex_alpha",
+      "v3_near_clip",
+      "v6_depth_order"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h3_near_clip": {
+        "max": 41,
+        "mean": 1.2417,
+        "pass": false
+      },
+      "h4_stretch": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h5_alpha": {
+        "max": 92,
+        "mean": 0.4684,
+        "pass": false
+      },
+      "h6_depth_order": {
+        "max": 99,
+        "mean": 56.7661,
+        "pass": false
+      },
+      "h7_mixed": {
+        "max": 153,
+        "mean": 3.0158,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 86,
+        "mean": 2.636,
+        "pass": false
+      },
+      "v1_cube": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v3_near_clip": {
+        "max": 145,
+        "mean": 8.3853,
+        "pass": false
+      },
+      "v4_stretch_light": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v5_glass_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v6_depth_order": {
+        "max": 98,
+        "mean": 47.4161,
+        "pass": false
+      }
+    }
+  },
+  "R5": {
+    "desc": "alpha 混合在 sRGB 编码空间做（应在线性光空间）",
+    "failed_scenes": [
+      "h5_alpha",
+      "h7_mixed",
+      "h8_tex_alpha",
+      "v5_glass_alpha"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h4_stretch": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h5_alpha": {
+        "max": 43,
+        "mean": 12.5479,
+        "pass": false
+      },
+      "h6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h7_mixed": {
+        "max": 29,
+        "mean": 1.1411,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 33,
+        "mean": 5.8886,
+        "pass": false
+      },
+      "v1_cube": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v4_stretch_light": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v5_glass_alpha": {
+        "max": 29,
+        "mean": 6.4399,
+        "pass": false
+      },
+      "v6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "R6": {
+    "desc": "双线性采样纹素中心取 i/w 而非 (i+0.5)/w",
+    "failed_scenes": [
+      "h2_floor_texture",
+      "h7_mixed",
+      "h8_tex_alpha",
+      "v2_floor_texture"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 112,
+        "mean": 21.8301,
+        "pass": false
+      },
+      "h3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h4_stretch": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h5_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h7_mixed": {
+        "max": 116,
+        "mean": 17.2366,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 131,
+        "mean": 25.5717,
+        "pass": false
+      },
+      "v1_cube": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 114,
+        "mean": 22.5622,
+        "pass": false
+      },
+      "v3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v4_stretch_light": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v5_glass_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "R7": {
+    "desc": "纹理像素未做 sRGB→线性 解码",
+    "failed_scenes": [
+      "h2_floor_texture",
+      "h7_mixed",
+      "h8_tex_alpha",
+      "v2_floor_texture"
+    ],
+    "rows": {
+      "h1_cube_tilt": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h2_floor_texture": {
+        "max": 64,
+        "mean": 19.4733,
+        "pass": false
+      },
+      "h3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h4_stretch": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h5_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "h7_mixed": {
+        "max": 65,
+        "mean": 14.8655,
+        "pass": false
+      },
+      "h8_tex_alpha": {
+        "max": 59,
+        "mean": 30.5242,
+        "pass": false
+      },
+      "v1_cube": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v2_floor_texture": {
+        "max": 65,
+        "mean": 20.1598,
+        "pass": false
+      },
+      "v3_near_clip": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v4_stretch_light": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v5_glass_alpha": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      },
+      "v6_depth_order": {
+        "max": 0,
+        "mean": 0.0,
+        "pass": true
+      }
+    }
+  }
+}

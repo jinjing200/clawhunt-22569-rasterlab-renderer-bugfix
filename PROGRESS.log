@@ -1,0 +1,9 @@
+2026-12-31 21:40 CST 接单参谋起 22569（B6 Bug Fixing·图形渲染引擎·专家 $113，21:18 CST 中标签，截止 2027-01-03 21:18 CST）；实读 /problems/22569 4 条 AC
+2026-12-31 21:42 CST 选题 rasterlab：纯标准库 CPU 软件渲染器，7 个缺陷（R1 透视校正 / R2 裁剪 w 插值 / R3 法线矩阵 / R4 深度缓冲逐物体清空 / R5 sRGB 空间混合 / R6 纹素中心 / R7 纹理 sRGB 解码）
+2026-12-31 21:44 CST 写参考实现 renderer/{vec,color,texture,mesh,clip,shading,raster,pipeline,cli}.py + tools/gen_scenes.py（6 可见场景 + 4 网格 + 2 纹理）
+2026-12-31 21:46 CST 写 tools/make_broken.py（7 个缺陷补丁，可单独注入）；起始工程与参考解渲染 6 可见场景：v1 差 1、v2 201、v3 145、v4 90、v5 29、v6 98
+2026-12-31 21:47 CST 加 pyramid 网格（斜面法线）让 R3 可见；h4 缩放从 [0.35,2.4,1.1] 调到 [0.45,1.9,1.0]（细针改回可辨认形状）
+2026-12-31 21:48 CST checks/variants.py 缺陷隔离：7/7 缺陷单独注入均被抓出（R1 5 场景 / R2 5 / R3 3 / R4 7 / R5 4 / R6 4 / R7 4），全注入时 12/14 场景不过（v1_cube、h1_cube_tilt 为基线通过）
+2026-12-31 21:49 CST 写判分器 tests/test_outputs.py（32 CHECK）+ test.sh；起始工程 6/32 reward 0、参考解 32/32 reward 1.0；可见测试 12 条 5 失败
+2026-12-31 21:50 CST 写 instruction.md（渲染规范逐条可判）、docs/rubric.md + rubric.json（5 维 100 分 + 8 条 BC）、SOURCES.md、README.md、task.toml、Dockerfile
+2026-12-31 21:50 CST 启动盲测试做子代理 blind-trial-22569（checks/trial_app，只见 instruction.md + app）

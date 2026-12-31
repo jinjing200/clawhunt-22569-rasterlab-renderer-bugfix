@@ -1,0 +1,30 @@
+# Harbor task definition — problem 22569 (#13556)
+version = "1.0"
+
+[metadata]
+task_id = "22569-graphics-renderer-bugfix"
+title = "[客户代发] B6 Bug Fixing·图形渲染引擎·专家·#13556 「rasterlab」软件渲染器缺陷修复"
+category = "backend"
+domain = "graphics-rendering-engine"
+difficulty = "expert"
+source_problem = 22569
+tags = ["bug-fixing", "software-renderer", "rasterization", "perspective-correct", "depth-buffer", "color-space", "harbor"]
+expert_time_estimate_hours = 3.0
+instruction = "instruction.md"
+
+[verifier]
+timeout_sec = 900
+entry = "tests/test.sh"
+reward_txt = "/logs/verifier/reward.txt"
+reward_json = "/logs/verifier/reward.json"
+
+[agent]
+timeout_sec = 14400
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+docker_image = "python:3.11-slim"
+workdir = "/app"

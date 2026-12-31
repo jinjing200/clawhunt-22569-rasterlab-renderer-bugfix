@@ -1,0 +1,183 @@
+{
+  "golden_reproducible": {
+    "diff": [],
+    "same": 14,
+    "total": 14
+  },
+  "reference": {
+    "checks_failed": 0,
+    "checks_passed": 32,
+    "checks_total": 32,
+    "exit_code": 0,
+    "failed_check_ids": [],
+    "groups": {
+      "HID": {
+        "failed": 0,
+        "passed": 16,
+        "total": 16
+      },
+      "VIS": {
+        "failed": 0,
+        "passed": 12,
+        "total": 12
+      },
+      "contract": {
+        "failed": 0,
+        "passed": 2,
+        "total": 2
+      },
+      "tests": {
+        "failed": 0,
+        "passed": 2,
+        "total": 2
+      }
+    },
+    "reward": 1.0,
+    "task": "22569-graphics-renderer-bugfix"
+  },
+  "solve_sh_rc": 0,
+  "starter": {
+    "checks_failed": 26,
+    "checks_passed": 6,
+    "checks_total": 32,
+    "exit_code": 1,
+    "failed_check_ids": [
+      "HID-h2_floor_texture-MAX",
+      "HID-h2_floor_texture-MEAN",
+      "HID-h3_near_clip-MAX",
+      "HID-h3_near_clip-MEAN",
+      "HID-h4_stretch-MAX",
+      "HID-h4_stretch-MEAN",
+      "HID-h5_alpha-MAX",
+      "HID-h5_alpha-MEAN",
+      "HID-h6_depth_order-MAX",
+      "HID-h6_depth_order-MEAN",
+      "HID-h7_mixed-MAX",
+      "HID-h7_mixed-MEAN",
+      "HID-h8_tex_alpha-MAX",
+      "HID-h8_tex_alpha-MEAN",
+      "VIS-v2_floor_texture-MAX",
+      "VIS-v2_floor_texture-MEAN",
+      "VIS-v3_near_clip-MAX",
+      "VIS-v3_near_clip-MEAN",
+      "VIS-v4_stretch_light-MAX",
+      "VIS-v4_stretch_light-MEAN",
+      "VIS-v5_glass_alpha-MAX",
+      "VIS-v5_glass_alpha-MEAN",
+      "VIS-v6_depth_order-MAX",
+      "VIS-v6_depth_order-MEAN",
+      "TESTS-ADDED",
+      "TESTS-PASS"
+    ],
+    "groups": {
+      "HID": {
+        "failed": 14,
+        "passed": 2,
+        "total": 16
+      },
+      "VIS": {
+        "failed": 10,
+        "passed": 2,
+        "total": 12
+      },
+      "contract": {
+        "failed": 0,
+        "passed": 2,
+        "total": 2
+      },
+      "tests": {
+        "failed": 2,
+        "passed": 0,
+        "total": 2
+      }
+    },
+    "reward": 0.0,
+    "task": "22569-graphics-renderer-bugfix"
+  },
+  "variants": {
+    "ALL": {
+      "desc": "全部 7 个缺陷",
+      "failed_scenes": [
+        "h2_floor_texture",
+        "h3_near_clip",
+        "h4_stretch",
+        "h5_alpha",
+        "h6_depth_order",
+        "h7_mixed",
+        "h8_tex_alpha",
+        "v2_floor_texture",
+        "v3_near_clip",
+        "v4_stretch_light",
+        "v5_glass_alpha",
+        "v6_depth_order"
+      ]
+    },
+    "R1": {
+      "desc": "属性按屏幕重心坐标线性插值，缺透视校正（1/w）",
+      "failed_scenes": [
+        "h2_floor_texture",
+        "h5_alpha",
+        "h7_mixed",
+        "h8_tex_alpha",
+        "v2_floor_texture"
+      ]
+    },
+    "R2": {
+      "desc": "近平面裁剪生成的交点沿用端点 w，未对 w 插值",
+      "failed_scenes": [
+        "h2_floor_texture",
+        "h3_near_clip",
+        "h7_mixed",
+        "v2_floor_texture",
+        "v3_near_clip"
+      ]
+    },
+    "R3": {
+      "desc": "法线用模型矩阵 3x3 变换，缺逆转置",
+      "failed_scenes": [
+        "h4_stretch",
+        "h7_mixed",
+        "v4_stretch_light"
+      ]
+    },
+    "R4": {
+      "desc": "深度缓冲在每个物体前被清空（应整帧一次）",
+      "failed_scenes": [
+        "h3_near_clip",
+        "h5_alpha",
+        "h6_depth_order",
+        "h7_mixed",
+        "h8_tex_alpha",
+        "v3_near_clip",
+        "v6_depth_order"
+      ]
+    },
+    "R5": {
+      "desc": "alpha 混合在 sRGB 编码空间做（应在线性光空间）",
+      "failed_scenes": [
+        "h5_alpha",
+        "h7_mixed",
+        "h8_tex_alpha",
+        "v5_glass_alpha"
+      ]
+    },
+    "R6": {
+      "desc": "双线性采样纹素中心取 i/w 而非 (i+0.5)/w",
+      "failed_scenes": [
+        "h2_floor_texture",
+        "h7_mixed",
+        "h8_tex_alpha",
+        "v2_floor_texture"
+      ]
+    },
+    "R7": {
+      "desc": "纹理像素未做 sRGB→线性 解码",
+      "failed_scenes": [
+        "h2_floor_texture",
+        "h7_mixed",
+        "h8_tex_alpha",
+        "v2_floor_texture"
+      ]
+    }
+  }
+}
