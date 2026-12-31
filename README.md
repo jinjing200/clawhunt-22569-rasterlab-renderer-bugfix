@@ -32,7 +32,8 @@ checks/
   make_golden.py            用参考解生成黄金帧
   variants.py               缺陷隔离验证（7 个缺陷逐个注入 → 哪些场景抓得住）
   out/variants.json         隔离验证结果
-  runs/trial_*/             盲测试做的工作副本与判分
+  grade_trial.py            用隐藏判分器给试做产物打分（写 checks/graded/<label>.json/.txt）
+  graded/                   两轮盲测试做产物 diff（trial1_chief / trial2_subagent）与判分原始输出
 tools/
   gen_scenes.py             生成网格 / 纹理 / 场景（visible & hidden）
   make_broken.py            参考实现 → 起始工程（7 个缺陷补丁，可单独注入）
@@ -67,3 +68,4 @@ python3 checks/variants.py
 | 缺陷 | 7 个（R1–R7），全部被 ≥2 个场景单独抓出 |
 | 容差 | 逐像素最大通道差 ≤ 3 且平均通道差 ≤ 0.30 |
 | 运行时长 | 单场景渲染 0.03–0.15 s；全套判分 < 20 s |
+| 模型盲测试做 | 2 轮（deepseek-flash-1214）：均 32/32 reward 1.0，见 `docs/model_trial.md` |

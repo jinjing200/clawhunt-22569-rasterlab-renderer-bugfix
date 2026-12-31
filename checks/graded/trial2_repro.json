@@ -1,0 +1,31 @@
+{
+  "reward": 1.0,
+  "checks_total": 32,
+  "checks_passed": 32,
+  "checks_failed": 0,
+  "exit_code": 0,
+  "groups": {
+    "HID": {
+      "total": 16,
+      "passed": 16,
+      "failed": 0
+    },
+    "VIS": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    "contract": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "tests": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0
+    }
+  },
+  "failed_check_ids": [],
+  "task": "22569-graphics-renderer-bugfix"
+}

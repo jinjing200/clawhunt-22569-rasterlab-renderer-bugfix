@@ -1,0 +1,33 @@
+CHECK|HID-h1_cube_tilt-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h1_cube_tilt-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h2_floor_texture-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h2_floor_texture-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h3_near_clip-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h3_near_clip-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h4_stretch-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h4_stretch-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h5_alpha-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h5_alpha-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h6_depth_order-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h6_depth_order-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h7_mixed-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h7_mixed-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|HID-h8_tex_alpha-MAX|HID|PASS|max=0 tol=3
+CHECK|HID-h8_tex_alpha-MEAN|HID|PASS|mean=0.000 tol=0.30
+CHECK|VIS-v1_cube-MAX|VIS|PASS|max=0 tol=3
+CHECK|VIS-v1_cube-MEAN|VIS|PASS|mean=0.000 tol=0.30
+CHECK|VIS-v2_floor_texture-MAX|VIS|PASS|max=0 tol=3
+CHECK|VIS-v2_floor_texture-MEAN|VIS|PASS|mean=0.000 tol=0.30
+CHECK|VIS-v3_near_clip-MAX|VIS|PASS|max=0 tol=3
+CHECK|VIS-v3_near_clip-MEAN|VIS|PASS|mean=0.000 tol=0.30
+CHECK|VIS-v4_stretch_light-MAX|VIS|PASS|max=0 tol=3
+CHECK|VIS-v4_stretch_light-MEAN|VIS|PASS|mean=0.000 tol=0.30
+CHECK|VIS-v5_glass_alpha-MAX|VIS|PASS|max=0 tol=3
+CHECK|VIS-v5_glass_alpha-MEAN|VIS|PASS|mean=0.000 tol=0.30
+CHECK|VIS-v6_depth_order-MAX|VIS|PASS|max=0 tol=3
+CHECK|VIS-v6_depth_order-MEAN|VIS|PASS|mean=0.000 tol=0.30
+CHECK|DET-REPEAT|contract|PASS|sha 35e8b6705649 vs 35e8b6705649
+CHECK|META-CONTRACT|contract|PASS|keys=8 sha_match=True
+CHECK|TESTS-ADDED|tests|PASS|test_bug_* count=7 need>=3
+CHECK|TESTS-PASS|tests|PASS|OK
+SUMMARY|total=32|passed=32|failed=0

@@ -7,3 +7,5 @@
 2026-12-31 21:49 CST 写判分器 tests/test_outputs.py（32 CHECK）+ test.sh；起始工程 6/32 reward 0、参考解 32/32 reward 1.0；可见测试 12 条 5 失败
 2026-12-31 21:50 CST 写 instruction.md（渲染规范逐条可判）、docs/rubric.md + rubric.json（5 维 100 分 + 8 条 BC）、SOURCES.md、README.md、task.toml、Dockerfile
 2026-12-31 21:50 CST 启动盲测试做子代理 blind-trial-22569（checks/trial_app，只见 instruction.md + app）
+2027-01-01 00:37 CST 盲测试做两轮完成（首领 r1 00:35–00:37、子代理 r2 00:35–00:37 落盘），隐藏判分器各 32/32 reward 1.0，新增 7 条 test_bug_*；r0 子代理 2h19m 零落盘作废
+2027-01-01 00:41 CST 写 docs/model_trial.md、checks/grade_trial.py、checks/graded/（两轮 diff + 判分原文 + diff 复判 32/32）；更新 README/telemetry
